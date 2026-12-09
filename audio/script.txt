@@ -1,0 +1,29 @@
+Hubble's first images were blurry because of a mistake thinner than a hair.
+It launched in 1990.
+Its main mirror is 2.4 meters wide.
+It was polished more smoothly than almost any mirror before it.
+Engineers expected the sharpest pictures ever taken of space.
+The first images arrived.
+Every star was surrounded by a soft, blurry halo.
+Something was wrong with the mirror.
+Investigators measured the problem.
+The edge of the mirror was too flat by about two micrometers.
+That is roughly one fiftieth of the width of a human hair.
+The mirror was polished perfectly, but to the wrong shape.
+The cause was a measuring tool used during the polishing.
+One small part inside it was placed about one millimeter out of position.
+So the tool gave a wrong reading, and the mirror was shaped to match it.
+The light from the mirror no longer came to one sharp point.
+It spread out slightly, and the images blurred.
+Replacing the mirror in orbit was not possible.
+So engineers designed a correction instead.
+The idea was like giving the telescope a pair of glasses.
+New optics would bend the light in the opposite way to the mirror's error.
+In December 1993, astronauts flew to Hubble.
+They worked in space suits for days, installing the new instruments.
+They placed the corrective optics in front of the telescope's instruments.
+The next images came back sharp.
+Stars became small, clear points.
+Distant galaxies showed their detail.
+Hubble kept working for decades after that.
+The mistake was one millimeter in a measuring tool, and it was fixed in orbit.
