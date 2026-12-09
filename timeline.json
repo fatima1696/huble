@@ -1,0 +1,1106 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2535,
+  "durationSec": 84.5,
+  "shots": [
+    {
+      "id": 1,
+      "sceneId": "hubble_orbit",
+      "startSec": 0.0,
+      "endSec": 5.33,
+      "label": "Hook & 1990 Launch",
+      "startFrame": 0,
+      "endFrame": 160
+    },
+    {
+      "id": 2,
+      "sceneId": "mirror_polish",
+      "startSec": 5.33,
+      "endSec": 11.67,
+      "label": "2.4m Mirror Polishing",
+      "startFrame": 160,
+      "endFrame": 350
+    },
+    {
+      "id": 3,
+      "sceneId": "expectation_cosmos",
+      "startSec": 11.67,
+      "endSec": 15.2,
+      "label": "Sharpest Expectations",
+      "startFrame": 350,
+      "endFrame": 456
+    },
+    {
+      "id": 4,
+      "sceneId": "blurry_halo",
+      "startSec": 15.2,
+      "endSec": 20.0,
+      "label": "Blurry Star Halos",
+      "startFrame": 456,
+      "endFrame": 600
+    },
+    {
+      "id": 5,
+      "sceneId": "mirror_cutaway_scan",
+      "startSec": 20.0,
+      "endSec": 23.83,
+      "label": "Diagnostic Scan",
+      "startFrame": 600,
+      "endFrame": 715
+    },
+    {
+      "id": 6,
+      "sceneId": "micrometer_profile",
+      "startSec": 23.83,
+      "endSec": 30.23,
+      "label": "2 Micrometer Edge Error",
+      "startFrame": 715,
+      "endFrame": 907
+    },
+    {
+      "id": 7,
+      "sceneId": "wrong_shape_contour",
+      "startSec": 30.23,
+      "endSec": 33.43,
+      "label": "Perfectly Wrong Shape",
+      "startFrame": 907,
+      "endFrame": 1003
+    },
+    {
+      "id": 8,
+      "sceneId": "null_corrector",
+      "startSec": 33.43,
+      "endSec": 40.13,
+      "label": "1mm Null Corrector Flaw",
+      "startFrame": 1003,
+      "endFrame": 1204
+    },
+    {
+      "id": 9,
+      "sceneId": "wrong_reading_beam",
+      "startSec": 40.13,
+      "endSec": 43.6,
+      "label": "Wrong Metrology Reading",
+      "startFrame": 1204,
+      "endFrame": 1308
+    },
+    {
+      "id": 10,
+      "sceneId": "aberration_rays",
+      "startSec": 43.6,
+      "endSec": 49.47,
+      "label": "Spherical Aberration Rays",
+      "startFrame": 1308,
+      "endFrame": 1484
+    },
+    {
+      "id": 11,
+      "sceneId": "cant_replace_orbit",
+      "startSec": 49.47,
+      "endSec": 54.67,
+      "label": "Cannot Replace In Orbit",
+      "startFrame": 1484,
+      "endFrame": 1640
+    },
+    {
+      "id": 12,
+      "sceneId": "glasses_costar",
+      "startSec": 54.67,
+      "endSec": 61.17,
+      "label": "COSTAR Glasses Optics",
+      "startFrame": 1640,
+      "endFrame": 1835
+    },
+    {
+      "id": 13,
+      "sceneId": "eva_servicing",
+      "startSec": 61.17,
+      "endSec": 71.55,
+      "label": "Dec 1993 Astronaut Repair",
+      "startFrame": 1835,
+      "endFrame": 2146
+    },
+    {
+      "id": 14,
+      "sceneId": "sharp_payoff",
+      "startSec": 71.55,
+      "endSec": 84.5,
+      "label": "Sharp Galaxies & Legacy",
+      "startFrame": 2146,
+      "endFrame": 2535
+    }
+  ],
+  "subtitles": [
+    {
+      "startSec": 0.1,
+      "endSec": 1.1495,
+      "words": [
+        "Hubble's",
+        "first",
+        "images"
+      ]
+    },
+    {
+      "startSec": 1.1495,
+      "endSec": 1.9632,
+      "words": [
+        "were",
+        "blurry",
+        "because"
+      ]
+    },
+    {
+      "startSec": 1.9632,
+      "endSec": 2.541,
+      "words": [
+        "of",
+        "a",
+        "mistake"
+      ]
+    },
+    {
+      "startSec": 2.541,
+      "endSec": 2.9774,
+      "words": [
+        "thinner",
+        "than",
+        "a"
+      ]
+    },
+    {
+      "startSec": 2.9774,
+      "endSec": 3.4583,
+      "words": [
+        "hair"
+      ]
+    },
+    {
+      "startSec": 3.7175,
+      "endSec": 5.248,
+      "words": [
+        "It",
+        "launched",
+        "in 1990"
+      ]
+    },
+    {
+      "startSec": 5.5099,
+      "endSec": 6.3236,
+      "words": [
+        "Its",
+        "main",
+        "mirror"
+      ]
+    },
+    {
+      "startSec": 6.3236,
+      "endSec": 7.6443,
+      "words": [
+        "is",
+        "2.4",
+        "meters"
+      ]
+    },
+    {
+      "startSec": 7.6443,
+      "endSec": 8.1371,
+      "words": [
+        "wide"
+      ]
+    },
+    {
+      "startSec": 8.399,
+      "endSec": 9.0948,
+      "words": [
+        "It",
+        "was",
+        "polished"
+      ]
+    },
+    {
+      "startSec": 9.0948,
+      "endSec": 9.8967,
+      "words": [
+        "more",
+        "smoothly",
+        "than"
+      ]
+    },
+    {
+      "startSec": 9.8967,
+      "endSec": 10.9934,
+      "words": [
+        "almost",
+        "any",
+        "mirror"
+      ]
+    },
+    {
+      "startSec": 10.9934,
+      "endSec": 11.5805,
+      "words": [
+        "before",
+        "it"
+      ]
+    },
+    {
+      "startSec": 11.8425,
+      "endSec": 12.8802,
+      "words": [
+        "Engineers",
+        "expected"
+      ]
+    },
+    {
+      "startSec": 12.8802,
+      "endSec": 13.9415,
+      "words": [
+        "the",
+        "sharpest",
+        "pictures"
+      ]
+    },
+    {
+      "startSec": 13.9415,
+      "endSec": 14.5075,
+      "words": [
+        "ever",
+        "taken",
+        "of"
+      ]
+    },
+    {
+      "startSec": 14.5075,
+      "endSec": 15.1064,
+      "words": [
+        "space"
+      ]
+    },
+    {
+      "startSec": 15.3684,
+      "endSec": 16.2882,
+      "words": [
+        "The",
+        "first",
+        "images"
+      ]
+    },
+    {
+      "startSec": 16.2882,
+      "endSec": 16.8281,
+      "words": [
+        "arrived"
+      ]
+    },
+    {
+      "startSec": 17.0901,
+      "endSec": 17.774,
+      "words": [
+        "Every",
+        "star",
+        "was"
+      ]
+    },
+    {
+      "startSec": 17.774,
+      "endSec": 18.4108,
+      "words": [
+        "surrounded",
+        "by",
+        "a"
+      ]
+    },
+    {
+      "startSec": 18.4108,
+      "endSec": 18.950699999999998,
+      "words": [
+        "soft"
+      ]
+    },
+    {
+      "startSec": 19.1184,
+      "endSec": 19.882399999999997,
+      "words": [
+        "blurry",
+        "halo"
+      ]
+    },
+    {
+      "startSec": 20.1443,
+      "endSec": 20.9816,
+      "words": [
+        "Something",
+        "was",
+        "wrong"
+      ]
+    },
+    {
+      "startSec": 20.9816,
+      "endSec": 21.662999999999997,
+      "words": [
+        "with",
+        "the",
+        "mirror"
+      ]
+    },
+    {
+      "startSec": 21.925,
+      "endSec": 23.2104,
+      "words": [
+        "Investigators",
+        "measured"
+      ]
+    },
+    {
+      "startSec": 23.2104,
+      "endSec": 23.7503,
+      "words": [
+        "the",
+        "problem"
+      ]
+    },
+    {
+      "startSec": 24.0123,
+      "endSec": 24.4132,
+      "words": [
+        "The",
+        "edge",
+        "of"
+      ]
+    },
+    {
+      "startSec": 24.4132,
+      "endSec": 24.9793,
+      "words": [
+        "the",
+        "mirror",
+        "was"
+      ]
+    },
+    {
+      "startSec": 24.9793,
+      "endSec": 25.7929,
+      "words": [
+        "too",
+        "flat",
+        "by"
+      ]
+    },
+    {
+      "startSec": 25.7929,
+      "endSec": 27.122899999999998,
+      "words": [
+        "about",
+        "two",
+        "micrometers"
+      ]
+    },
+    {
+      "startSec": 27.3849,
+      "endSec": 28.0335,
+      "words": [
+        "That",
+        "is",
+        "roughly"
+      ]
+    },
+    {
+      "startSec": 28.0335,
+      "endSec": 28.9179,
+      "words": [
+        "one",
+        "fiftieth",
+        "of"
+      ]
+    },
+    {
+      "startSec": 28.9179,
+      "endSec": 29.366,
+      "words": [
+        "the",
+        "width",
+        "of"
+      ]
+    },
+    {
+      "startSec": 29.366,
+      "endSec": 30.153599999999997,
+      "words": [
+        "a",
+        "human",
+        "hair"
+      ]
+    },
+    {
+      "startSec": 30.4156,
+      "endSec": 30.9934,
+      "words": [
+        "The",
+        "mirror",
+        "was"
+      ]
+    },
+    {
+      "startSec": 30.9934,
+      "endSec": 32.1111,
+      "words": [
+        "polished",
+        "perfectly"
+      ]
+    },
+    {
+      "startSec": 32.208,
+      "endSec": 32.5146,
+      "words": [
+        "but",
+        "to",
+        "the"
+      ]
+    },
+    {
+      "startSec": 32.5146,
+      "endSec": 33.3258,
+      "words": [
+        "wrong",
+        "shape"
+      ]
+    },
+    {
+      "startSec": 33.5877,
+      "endSec": 34.2481,
+      "words": [
+        "The",
+        "cause",
+        "was"
+      ]
+    },
+    {
+      "startSec": 34.2481,
+      "endSec": 35.0618,
+      "words": [
+        "a",
+        "measuring",
+        "tool"
+      ]
+    },
+    {
+      "startSec": 35.0618,
+      "endSec": 35.616,
+      "words": [
+        "used",
+        "during",
+        "the"
+      ]
+    },
+    {
+      "startSec": 35.616,
+      "endSec": 36.2267,
+      "words": [
+        "polishing"
+      ]
+    },
+    {
+      "startSec": 36.4887,
+      "endSec": 37.3495,
+      "words": [
+        "One",
+        "small",
+        "part"
+      ]
+    },
+    {
+      "startSec": 37.3495,
+      "endSec": 37.9863,
+      "words": [
+        "inside",
+        "it",
+        "was"
+      ]
+    },
+    {
+      "startSec": 37.9863,
+      "endSec": 38.7764,
+      "words": [
+        "placed",
+        "about",
+        "one"
+      ]
+    },
+    {
+      "startSec": 38.7764,
+      "endSec": 39.4722,
+      "words": [
+        "millimeter",
+        "out",
+        "of"
+      ]
+    },
+    {
+      "startSec": 39.4722,
+      "endSec": 40.0357,
+      "words": [
+        "position"
+      ]
+    },
+    {
+      "startSec": 40.2976,
+      "endSec": 40.8873,
+      "words": [
+        "So",
+        "the",
+        "tool"
+      ]
+    },
+    {
+      "startSec": 40.8873,
+      "endSec": 41.4887,
+      "words": [
+        "gave",
+        "a",
+        "wrong"
+      ]
+    },
+    {
+      "startSec": 41.4887,
+      "endSec": 42.1726,
+      "words": [
+        "reading",
+        "and",
+        "the"
+      ]
+    },
+    {
+      "startSec": 42.1726,
+      "endSec": 42.9038,
+      "words": [
+        "mirror",
+        "was",
+        "shaped"
+      ]
+    },
+    {
+      "startSec": 42.9038,
+      "endSec": 43.5026,
+      "words": [
+        "to",
+        "match",
+        "it"
+      ]
+    },
+    {
+      "startSec": 43.7646,
+      "endSec": 44.2835,
+      "words": [
+        "The",
+        "light",
+        "from"
+      ]
+    },
+    {
+      "startSec": 44.2835,
+      "endSec": 44.8967,
+      "words": [
+        "the",
+        "mirror",
+        "no"
+      ]
+    },
+    {
+      "startSec": 44.8967,
+      "endSec": 45.7575,
+      "words": [
+        "longer",
+        "came",
+        "to"
+      ]
+    },
+    {
+      "startSec": 45.7575,
+      "endSec": 46.733799999999995,
+      "words": [
+        "one",
+        "sharp",
+        "point"
+      ]
+    },
+    {
+      "startSec": 46.9958,
+      "endSec": 47.609,
+      "words": [
+        "It",
+        "spread",
+        "out"
+      ]
+    },
+    {
+      "startSec": 47.609,
+      "endSec": 48.2196,
+      "words": [
+        "slightly"
+      ]
+    },
+    {
+      "startSec": 48.3637,
+      "endSec": 48.9179,
+      "words": [
+        "and",
+        "the",
+        "images"
+      ]
+    },
+    {
+      "startSec": 48.9179,
+      "endSec": 49.363499999999995,
+      "words": [
+        "blurred"
+      ]
+    },
+    {
+      "startSec": 49.6255,
+      "endSec": 50.616,
+      "words": [
+        "Replacing",
+        "the",
+        "mirror"
+      ]
+    },
+    {
+      "startSec": 50.616,
+      "endSec": 51.2057,
+      "words": [
+        "in",
+        "orbit",
+        "was"
+      ]
+    },
+    {
+      "startSec": 51.2057,
+      "endSec": 52.0993,
+      "words": [
+        "not",
+        "possible"
+      ]
+    },
+    {
+      "startSec": 52.3613,
+      "endSec": 53.4344,
+      "words": [
+        "So",
+        "engineers",
+        "designed"
+      ]
+    },
+    {
+      "startSec": 53.4344,
+      "endSec": 54.564,
+      "words": [
+        "a",
+        "correction",
+        "instead"
+      ]
+    },
+    {
+      "startSec": 54.826,
+      "endSec": 55.5571,
+      "words": [
+        "The",
+        "idea",
+        "was"
+      ]
+    },
+    {
+      "startSec": 55.5571,
+      "endSec": 56.0288,
+      "words": [
+        "like",
+        "giving",
+        "the"
+      ]
+    },
+    {
+      "startSec": 56.0288,
+      "endSec": 56.9014,
+      "words": [
+        "telescope",
+        "a",
+        "pair"
+      ]
+    },
+    {
+      "startSec": 56.9014,
+      "endSec": 57.641799999999996,
+      "words": [
+        "of",
+        "glasses"
+      ]
+    },
+    {
+      "startSec": 57.9038,
+      "endSec": 58.7528,
+      "words": [
+        "New",
+        "optics",
+        "would"
+      ]
+    },
+    {
+      "startSec": 58.7528,
+      "endSec": 59.2953,
+      "words": [
+        "bend",
+        "the",
+        "light"
+      ]
+    },
+    {
+      "startSec": 59.2953,
+      "endSec": 59.9557,
+      "words": [
+        "in",
+        "the",
+        "opposite"
+      ]
+    },
+    {
+      "startSec": 59.9557,
+      "endSec": 60.2858,
+      "words": [
+        "way",
+        "to",
+        "the"
+      ]
+    },
+    {
+      "startSec": 60.2858,
+      "endSec": 61.0734,
+      "words": [
+        "mirror's",
+        "error"
+      ]
+    },
+    {
+      "startSec": 61.3354,
+      "endSec": 63.0074,
+      "words": [
+        "In",
+        "December 1993"
+      ]
+    },
+    {
+      "startSec": 63.0689,
+      "endSec": 63.859,
+      "words": [
+        "astronauts",
+        "flew",
+        "to"
+      ]
+    },
+    {
+      "startSec": 63.859,
+      "endSec": 64.24549999999999,
+      "words": [
+        "Hubble"
+      ]
+    },
+    {
+      "startSec": 64.5075,
+      "endSec": 65.05,
+      "words": [
+        "They",
+        "worked",
+        "in"
+      ]
+    },
+    {
+      "startSec": 65.05,
+      "endSec": 65.7929,
+      "words": [
+        "space",
+        "suits",
+        "for"
+      ]
+    },
+    {
+      "startSec": 65.7929,
+      "endSec": 66.925,
+      "words": [
+        "days",
+        "installing",
+        "the"
+      ]
+    },
+    {
+      "startSec": 66.925,
+      "endSec": 67.7479,
+      "words": [
+        "new",
+        "instruments"
+      ]
+    },
+    {
+      "startSec": 68.0099,
+      "endSec": 68.6113,
+      "words": [
+        "They",
+        "placed",
+        "the"
+      ]
+    },
+    {
+      "startSec": 68.6113,
+      "endSec": 69.5429,
+      "words": [
+        "corrective",
+        "optics"
+      ]
+    },
+    {
+      "startSec": 69.5429,
+      "endSec": 70.0618,
+      "words": [
+        "in",
+        "front",
+        "of"
+      ]
+    },
+    {
+      "startSec": 70.0618,
+      "endSec": 71.46249999999999,
+      "words": [
+        "the",
+        "telescope's",
+        "instruments"
+      ]
+    },
+    {
+      "startSec": 71.7245,
+      "endSec": 72.5146,
+      "words": [
+        "The",
+        "next",
+        "images"
+      ]
+    },
+    {
+      "startSec": 72.5146,
+      "endSec": 73.3847,
+      "words": [
+        "came",
+        "back",
+        "sharp"
+      ]
+    },
+    {
+      "startSec": 73.6467,
+      "endSec": 74.8588,
+      "words": [
+        "Stars",
+        "became",
+        "small"
+      ]
+    },
+    {
+      "startSec": 74.9203,
+      "endSec": 75.696,
+      "words": [
+        "clear",
+        "points"
+      ]
+    },
+    {
+      "startSec": 75.958,
+      "endSec": 76.8425,
+      "words": [
+        "Distant",
+        "galaxies"
+      ]
+    },
+    {
+      "startSec": 76.8425,
+      "endSec": 77.7833,
+      "words": [
+        "showed",
+        "their",
+        "detail"
+      ]
+    },
+    {
+      "startSec": 78.0453,
+      "endSec": 78.8943,
+      "words": [
+        "Hubble",
+        "kept",
+        "working"
+      ]
+    },
+    {
+      "startSec": 78.8943,
+      "endSec": 79.7552,
+      "words": [
+        "for",
+        "decades",
+        "after"
+      ]
+    },
+    {
+      "startSec": 79.7552,
+      "endSec": 80.08279999999999,
+      "words": [
+        "that"
+      ]
+    },
+    {
+      "startSec": 80.3448,
+      "endSec": 81.017,
+      "words": [
+        "The",
+        "mistake",
+        "was"
+      ]
+    },
+    {
+      "startSec": 81.017,
+      "endSec": 81.8778,
+      "words": [
+        "one",
+        "millimeter",
+        "in"
+      ]
+    },
+    {
+      "startSec": 81.8778,
+      "endSec": 82.8069,
+      "words": [
+        "a",
+        "measuring",
+        "tool"
+      ]
+    },
+    {
+      "startSec": 82.8684,
+      "endSec": 83.1396,
+      "words": [
+        "and",
+        "it",
+        "was"
+      ]
+    },
+    {
+      "startSec": 83.1396,
+      "endSec": 83.9154,
+      "words": [
+        "fixed",
+        "in",
+        "orbit"
+      ]
+    }
+  ],
+  "callouts": [
+    {
+      "startSec": 4.15,
+      "endSec": 5.35,
+      "text": "1990",
+      "style": "StatYellow"
+    },
+    {
+      "startSec": 6.45,
+      "endSec": 8.15,
+      "text": "2.4 METERS",
+      "style": "StatYellow"
+    },
+    {
+      "startSec": 26.0,
+      "endSec": 27.45,
+      "text": "2 \u03bcm",
+      "style": "StatOrange"
+    },
+    {
+      "startSec": 28.0,
+      "endSec": 30.15,
+      "text": "1/50 HAIR",
+      "style": "StatOrange"
+    },
+    {
+      "startSec": 38.5,
+      "endSec": 40.1,
+      "text": "1 MM ERROR",
+      "style": "StatOrange"
+    },
+    {
+      "startSec": 56.6,
+      "endSec": 57.8,
+      "text": "COSTAR",
+      "style": "StatYellow"
+    },
+    {
+      "startSec": 61.45,
+      "endSec": 63.05,
+      "text": "DEC 1993",
+      "style": "StatYellow"
+    },
+    {
+      "startSec": 78.8,
+      "endSec": 80.2,
+      "text": "30+ YEARS",
+      "style": "StatYellow"
+    },
+    {
+      "startSec": 81.0,
+      "endSec": 83.6,
+      "text": "1 MM \u2192 FIXED",
+      "style": "StatYellow"
+    }
+  ],
+  "sfx": [
+    {
+      "atSec": 5.3,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -13,
+      "trigger": "Cut to 2.4m mirror"
+    },
+    {
+      "atSec": 17.35,
+      "file": "sfx/thud.wav",
+      "gainDb": -11,
+      "trigger": "Blurry halo reveal"
+    },
+    {
+      "atSec": 23.8,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -13,
+      "trigger": "Micrometer profile cutaway"
+    },
+    {
+      "atSec": 38.55,
+      "file": "sfx/thud.wav",
+      "gainDb": -10,
+      "trigger": "1mm spacer offset reveal"
+    },
+    {
+      "atSec": 43.58,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -13,
+      "trigger": "Aberration ray diagram"
+    },
+    {
+      "atSec": 59.4,
+      "file": "sfx/snap.wav",
+      "gainDb": -11,
+      "trigger": "COSTAR sharp focus snap"
+    },
+    {
+      "atSec": 61.15,
+      "file": "sfx/whoosh.wav",
+      "gainDb": -12,
+      "trigger": "Dec 1993 servicing mission"
+    },
+    {
+      "atSec": 71.55,
+      "file": "sfx/snap.wav",
+      "gainDb": -10,
+      "trigger": "Sharp images return"
+    }
+  ]
+}
